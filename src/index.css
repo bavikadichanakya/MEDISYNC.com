@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap');
+
+:root {
+  --color-bg: #000000;
+  --color-dark-bg: #0a0a0a;
+  --color-accent: #fbbf24;
+  --color-accent-blue: #38bdf8;
+  --color-card-bg: rgba(15, 15, 15, 0.6);
+  --color-card-border: rgba(255, 255, 255, 0.08);
+  --color-card-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --color-text: #ffffff;
+  --color-text-muted: #94a3b8;
+  --color-page-text: #ffffff;
+  --font-main: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-serif: 'Syne', sans-serif;
+
+  --color-nav-bg: rgba(15, 15, 15, 0.8);
+  --color-nav-border: rgba(255, 255, 255, 0.08);
+  --color-hover-bg: rgba(255, 255, 255, 0.08);
+  --color-input-bg: rgba(0, 0, 0, 0.4);
+  --color-input-border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}

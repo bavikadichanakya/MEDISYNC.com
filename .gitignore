@@ -1,0 +1,9 @@
+# Ignore Python/Virtual Environments
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Ignore Editor/System files
+.vscode/
+.DS_Store
